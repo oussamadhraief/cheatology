@@ -17,7 +17,7 @@ export default function Services() {
       }
     });
     if (node) observer.current.observe(node);
-  });
+  }, []);
 
   return (
     <section className="flex flex-col items-center py-32 shadow-3xl">

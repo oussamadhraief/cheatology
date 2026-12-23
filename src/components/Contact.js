@@ -30,12 +30,12 @@ export default function Contact() {
             <label htmlFor='technologies' className='text-zinc-600 mt-8'>Technologies to use for your project</label>
             <input type="text" name="technologies" id='technologies' required onChange={handleChange} value={form.technologies} className='mt-2 bg-zinc-200 outline-none p-2.5 text-sm rounded' />
             <label htmlFor='description' className='text-zinc-600 mt-8'>Project description</label>
-            <textarea rows="4" cols="50" onChange={handleChange} required id='description' name='description' className='bg-zinc-200 rounded'>{form.description}</textarea>
+            <textarea rows="4" cols="50" onChange={handleChange} required id='description' name='description' value={form.description} className='bg-zinc-200 rounded' />
             <label htmlFor='deadline' className='text-zinc-600 mt-8'>Deadline for your project</label>
             <input type="date" name="deadline" required onChange={handleChange} value={form.deadline} id='deadline' className='mt-2 bg-zinc-200 outline-none p-2.5 text-sm rounded' />
             <p className='text-zinc-600 mt-8'>Would you like a full explanation of the project's code</p>
-            <label><input type="radio" name="explantion" required onChange={handleChange} value='yes' checked={form.explantion=='yes'}  className=' mr-2 mt-2 bg-zinc-200 outline-none p-2.5 text-sm rounded' />Yes</label>
-            <label><input type="radio" name="explantion" required onChange={handleChange} value='no' checked={form.explantion=='no'}  className='mr-2 mt-2 bg-zinc-200 outline-none p-2.5 text-sm rounded' />No, thanks</label>
+            <label><input type="radio" name="explantion" required onChange={handleChange} value='yes' checked={form.explantion==='yes'}  className=' mr-2 mt-2 bg-zinc-200 outline-none p-2.5 text-sm rounded' />Yes</label>
+            <label><input type="radio" name="explantion" required onChange={handleChange} value='no' checked={form.explantion==='no'}  className='mr-2 mt-2 bg-zinc-200 outline-none p-2.5 text-sm rounded' />No, thanks</label>
             <div className="w-32 mx-auto h-fit rounded-md bg-primary overflow-visible mt-14">
             <button className="w-32 py-3 border border-white rounded bg-primary text-white hover:translate-x-1 hover:-translate-y-1 transition-all">
               Contact us
